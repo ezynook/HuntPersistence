@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uSttx2zjMbY=",
+  "dgSpecHash": "1ru+DpWkZ7g=",
   "success": true,
-  "projectFilePath": "/Users/nook/Library/Application Support/Claude/scratch-workspaces/5bd9fa63-77db-4d5c-8c0e-c105b75f003b/e0022f63-f4d0-447a-983a-e1da6454bcc7/scratch-2026-12-17-7616e4/HuntPersistence/HuntPersistence.csproj",
+  "projectFilePath": "/Users/nook/Desktop/HuntPersistence/HuntPersistence.csproj",
   "expectedPackageFiles": [
     "/Users/nook/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
     "/Users/nook/.nuget/packages/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"

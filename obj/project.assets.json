@@ -420,11 +420,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/nook/Library/Application Support/Claude/scratch-workspaces/5bd9fa63-77db-4d5c-8c0e-c105b75f003b/e0022f63-f4d0-447a-983a-e1da6454bcc7/scratch-2026-12-17-7616e4/HuntPersistence/HuntPersistence.csproj",
+      "projectUniqueName": "/Users/nook/Desktop/HuntPersistence/HuntPersistence.csproj",
       "projectName": "Hunt-Persistence",
-      "projectPath": "/Users/nook/Library/Application Support/Claude/scratch-workspaces/5bd9fa63-77db-4d5c-8c0e-c105b75f003b/e0022f63-f4d0-447a-983a-e1da6454bcc7/scratch-2026-12-17-7616e4/HuntPersistence/HuntPersistence.csproj",
+      "projectPath": "/Users/nook/Desktop/HuntPersistence/HuntPersistence.csproj",
       "packagesPath": "/Users/nook/.nuget/packages/",
-      "outputPath": "/Users/nook/Library/Application Support/Claude/scratch-workspaces/5bd9fa63-77db-4d5c-8c0e-c105b75f003b/e0022f63-f4d0-447a-983a-e1da6454bcc7/scratch-2026-12-17-7616e4/HuntPersistence/obj/",
+      "outputPath": "/Users/nook/Desktop/HuntPersistence/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/nook/.nuget/NuGet/NuGet.Config"
